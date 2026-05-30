@@ -1,0 +1,108 @@
+Edge,Bootstrap stable in,Weighted vote,Max temporal periods,Temporally robust in,In PCMCI+ ref,Pillars (of 4)
+Durban_Monthly_Rainfall_mm_lag1 -> Rail_Market_Share,DirectLiNGAM,0.851,3,"GES, DirectLiNGAM, BN-HC",yes,4
+Vessel_Wait_Time_Avg_Hrs_lag1 -> Diesel_Price_RL_lag1,"GES, NOTEARS",1.399,2,BN-HC,no,3
+USD_ZAR_Exchange_Rate_lag1 -> Vessel_Wait_Time_Avg_Hrs_lag1,GES,1.0,2,"GES, DirectLiNGAM",no,3
+USD_ZAR_Exchange_Rate_lag1 -> Diesel_Price_RL_lag1,GES,1.0,3,DirectLiNGAM,no,3
+Vessel_Wait_Time_Avg_Hrs_lag1 -> USD_ZAR_Exchange_Rate_lag1,PC,0.903,2,BN-HC,no,3
+Theft_Incidents_lag1 -> Wagon_Availability_Ratio_lag1,DirectLiNGAM,0.851,3,GES,no,3
+Rail_Market_Share -> Carbon_Intensity_Score,DirectLiNGAM,0.851,0,none,yes,3
+Wagon_Availability_Ratio_lag1 -> Theft_Incidents_lag1,NOTEARS,0.399,2,NOTEARS,no,3
+Customer_Trust_Index_lag1 -> Durban_Monthly_Rainfall_mm_lag1,NOTEARS,0.399,2,NOTEARS,no,3
+Theft_Incidents_lag1 -> Vessel_Wait_Time_Avg_Hrs_lag1,"GES, DirectLiNGAM",1.851,1,none,no,2
+Customer_Trust_Index_lag1 -> Vessel_Wait_Time_Avg_Hrs_lag1,"GES, DirectLiNGAM",1.851,1,none,no,2
+Vessel_Wait_Time_Avg_Hrs_lag1 -> Load_Shedding_Hours_lag1,"GES, NOTEARS",1.399,1,none,no,2
+Customer_Trust_Index_lag1 -> Wagon_Availability_Ratio_lag1,GES,1.0,0,none,no,2
+Loco_Availability_Ratio_lag1 -> USD_ZAR_Exchange_Rate_lag1,GES,1.0,1,none,no,2
+Load_Shedding_Hours_lag1 -> Maintenance_Spend_Rm_lag1,GES,1.0,1,none,no,2
+Avg_Delay_Hours_lag1 -> Vessel_Wait_Time_Avg_Hrs_lag1,GES,1.0,1,none,no,2
+GDP_Growth_Proxy_lag1 -> USD_ZAR_Exchange_Rate_lag1,PC,0.903,1,none,no,2
+Vessel_Wait_Time_Avg_Hrs_lag1 -> Theft_Incidents_lag1,NOTEARS,0.399,1,none,no,2
+USD_ZAR_Exchange_Rate_lag1 -> GDP_Growth_Proxy_lag1,NOTEARS,0.399,1,none,no,2
+Customer_Trust_Index_lag1 -> GDP_Growth_Proxy_lag1,NOTEARS,0.399,1,none,no,2
+Customer_Trust_Index_lag1 -> Total_Port_Cargo_Tonnes_lag1,NOTEARS,0.399,1,none,no,2
+Carbon_Intensity_Score -> Rail_Market_Share,NOTEARS,0.399,0,none,no,2
+Customer_Trust_Index_lag1 -> Theft_Incidents_lag1,NOTEARS,0.399,0,none,no,2
+Durban_Monthly_Rainfall_mm_lag1 -> Avg_Delay_Hours_lag1,none,0.0,2,GES,no,1
+Avg_Delay_Hours_lag1 -> Total_Port_Cargo_Tonnes_lag1,none,0.0,2,"GES, NOTEARS",no,1
+GDP_Growth_Proxy_lag1 -> Theft_Incidents_lag1,none,0.0,2,"GES, BN-HC",no,1
+Loco_Availability_Ratio_lag1 -> Wagon_Availability_Ratio_lag1,none,0.0,3,"GES, PC, DirectLiNGAM",no,1
+Avg_Delay_Hours_lag1 -> Customer_Trust_Index_lag1,none,0.0,2,DirectLiNGAM,no,1
+USD_ZAR_Exchange_Rate_lag1 -> Avg_Delay_Hours_lag1,none,0.0,2,DirectLiNGAM,no,1
+Customer_Trust_Index_lag1 -> Avg_Delay_Hours_lag1,none,0.0,3,"GES, BN-HC, NOTEARS",no,1
+Theft_Incidents_lag1 -> Loco_Availability_Ratio_lag1,none,0.0,2,DirectLiNGAM,no,1
+Vessel_Wait_Time_Avg_Hrs_lag1 -> Maintenance_Spend_Rm_lag1,none,0.0,2,NOTEARS,no,1
+Vessel_Wait_Time_Avg_Hrs_lag1 -> Avg_Delay_Hours_lag1,none,0.0,2,DirectLiNGAM,no,1
+Vessel_Wait_Time_Avg_Hrs_lag1 -> Customer_Trust_Index_lag1,none,0.0,2,DirectLiNGAM,no,1
+Theft_Incidents_lag1 -> USD_ZAR_Exchange_Rate_lag1,none,0.0,2,DirectLiNGAM,no,1
+Load_Shedding_Hours_lag1 -> USD_ZAR_Exchange_Rate_lag1,none,0.0,2,DirectLiNGAM,no,1
+USD_ZAR_Exchange_Rate_lag1 -> Rail_Market_Share,none,0.0,2,DirectLiNGAM,no,1
+USD_ZAR_Exchange_Rate_lag1 -> Loco_Availability_Ratio_lag1,none,0.0,2,DirectLiNGAM,no,1
+Diesel_Price_RL_lag1 -> Maintenance_Spend_Rm_lag1,none,0.0,2,DirectLiNGAM,no,1
+Durban_Monthly_Rainfall_mm_lag1 -> Total_Port_Cargo_Tonnes_lag1,none,0.0,2,DirectLiNGAM,no,1
+Diesel_Price_RL_lag1 -> Vessel_Wait_Time_Avg_Hrs_lag1,none,0.0,2,DirectLiNGAM,no,1
+GDP_Growth_Proxy_lag1 -> Customer_Trust_Index_lag1,none,0.0,2,DirectLiNGAM,no,1
+Total_Port_Cargo_Tonnes_lag1 -> Avg_Delay_Hours_lag1,none,0.0,2,DirectLiNGAM,no,1
+GDP_Growth_Proxy_lag1 -> Loco_Availability_Ratio_lag1,none,0.0,2,DirectLiNGAM,no,1
+GDP_Growth_Proxy_lag1 -> Avg_Delay_Hours_lag1,none,0.0,2,DirectLiNGAM,no,1
+Vessel_Wait_Time_Avg_Hrs_lag1 -> Rail_Market_Share,none,0.0,2,NOTEARS,no,1
+GDP_Growth_Proxy_lag1 -> Diesel_Price_RL_lag1,none,0.0,2,DirectLiNGAM,no,1
+Theft_Incidents_lag1 -> GDP_Growth_Proxy_lag1,none,0.0,2,DirectLiNGAM,no,1
+USD_ZAR_Exchange_Rate_lag1 -> Load_Shedding_Hours_lag1,none,0.0,2,NOTEARS,no,1
+Diesel_Price_RL_lag1 -> Total_Port_Cargo_Tonnes_lag1,none,0.0,2,BN-HC,no,1
+Wagon_Availability_Ratio_lag1 -> Loco_Availability_Ratio_lag1,none,0.0,3,"BN-HC, NOTEARS",no,1
+Avg_Delay_Hours_lag1 -> Durban_Monthly_Rainfall_mm_lag1,none,0.0,2,NOTEARS,no,1
+Total_Port_Cargo_Tonnes_lag1 -> Rail_Market_Share,none,0.0,1,none,no,0
+USD_ZAR_Exchange_Rate_lag1 -> Total_Port_Cargo_Tonnes_lag1,none,0.0,1,none,no,0
+Load_Shedding_Hours_lag1 -> Loco_Availability_Ratio_lag1,none,0.0,1,none,no,0
+GDP_Growth_Proxy_lag1 -> Vessel_Wait_Time_Avg_Hrs_lag1,none,0.0,1,none,no,0
+Vessel_Wait_Time_Avg_Hrs_lag1 -> Loco_Availability_Ratio_lag1,none,0.0,1,none,no,0
+Durban_Monthly_Rainfall_mm_lag1 -> Customer_Trust_Index_lag1,none,0.0,1,none,no,0
+Load_Shedding_Hours_lag1 -> Rail_Market_Share,none,0.0,1,none,no,0
+GDP_Growth_Proxy_lag1 -> Total_Port_Cargo_Tonnes_lag1,none,0.0,1,none,no,0
+Maintenance_Spend_Rm_lag1 -> Vessel_Wait_Time_Avg_Hrs_lag1,none,0.0,1,none,no,0
+Theft_Incidents_lag1 -> Avg_Delay_Hours_lag1,none,0.0,1,none,no,0
+Wagon_Availability_Ratio_lag1 -> Vessel_Wait_Time_Avg_Hrs_lag1,none,0.0,1,none,no,0
+Loco_Availability_Ratio_lag1 -> Vessel_Wait_Time_Avg_Hrs_lag1,none,0.0,1,none,no,0
+Customer_Trust_Index_lag1 -> Diesel_Price_RL_lag1,none,0.0,1,none,no,0
+Durban_Monthly_Rainfall_mm_lag1 -> GDP_Growth_Proxy_lag1,none,0.0,1,none,no,0
+Rail_Market_Share -> GDP_Growth_Proxy_lag1,none,0.0,1,none,no,0
+Theft_Incidents_lag1 -> Total_Port_Cargo_Tonnes_lag1,none,0.0,1,none,no,0
+Maintenance_Spend_Rm_lag1 -> Customer_Trust_Index_lag1,none,0.0,1,none,no,0
+Wagon_Availability_Ratio_lag1 -> Customer_Trust_Index_lag1,none,0.0,1,none,no,0
+Load_Shedding_Hours_lag1 -> GDP_Growth_Proxy_lag1,none,0.0,1,none,no,0
+Rail_Market_Share -> Vessel_Wait_Time_Avg_Hrs_lag1,none,0.0,1,none,no,0
+Wagon_Availability_Ratio_lag1 -> USD_ZAR_Exchange_Rate_lag1,none,0.0,1,none,no,0
+Maintenance_Spend_Rm_lag1 -> Load_Shedding_Hours_lag1,none,0.0,1,none,no,0
+Diesel_Price_RL_lag1 -> GDP_Growth_Proxy_lag1,none,0.0,1,none,no,0
+Loco_Availability_Ratio_lag1 -> Load_Shedding_Hours_lag1,none,0.0,1,none,no,0
+Vessel_Wait_Time_Avg_Hrs_lag1 -> Wagon_Availability_Ratio_lag1,none,0.0,1,none,no,0
+Vessel_Wait_Time_Avg_Hrs_lag1 -> GDP_Growth_Proxy_lag1,none,0.0,1,none,no,0
+Avg_Delay_Hours_lag1 -> Loco_Availability_Ratio_lag1,none,0.0,1,none,no,0
+Total_Port_Cargo_Tonnes_lag1 -> Theft_Incidents_lag1,none,0.0,1,none,no,0
+GDP_Growth_Proxy_lag1 -> Rail_Market_Share,none,0.0,1,none,no,0
+Avg_Delay_Hours_lag1 -> Maintenance_Spend_Rm_lag1,none,0.0,1,none,no,0
+Theft_Incidents_lag1 -> Rail_Market_Share,none,0.0,1,none,no,0
+Loco_Availability_Ratio_lag1 -> Diesel_Price_RL_lag1,none,0.0,1,none,no,0
+Diesel_Price_RL_lag1 -> Load_Shedding_Hours_lag1,none,0.0,1,none,no,0
+Maintenance_Spend_Rm_lag1 -> Durban_Monthly_Rainfall_mm_lag1,none,0.0,1,none,no,0
+Theft_Incidents_lag1 -> Load_Shedding_Hours_lag1,none,0.0,1,none,no,0
+Diesel_Price_RL_lag1 -> Loco_Availability_Ratio_lag1,none,0.0,1,none,no,0
+Theft_Incidents_lag1 -> Customer_Trust_Index_lag1,none,0.0,1,none,no,0
+Maintenance_Spend_Rm_lag1 -> Wagon_Availability_Ratio_lag1,none,0.0,1,none,no,0
+USD_ZAR_Exchange_Rate_lag1 -> Maintenance_Spend_Rm_lag1,none,0.0,1,none,no,0
+GDP_Growth_Proxy_lag1 -> Wagon_Availability_Ratio_lag1,none,0.0,1,none,no,0
+Customer_Trust_Index_lag1 -> USD_ZAR_Exchange_Rate_lag1,none,0.0,1,none,no,0
+Maintenance_Spend_Rm_lag1 -> GDP_Growth_Proxy_lag1,none,0.0,1,none,no,0
+Theft_Incidents_lag1 -> Maintenance_Spend_Rm_lag1,none,0.0,1,none,no,0
+Maintenance_Spend_Rm_lag1 -> USD_ZAR_Exchange_Rate_lag1,none,0.0,1,none,no,0
+USD_ZAR_Exchange_Rate_lag1 -> Customer_Trust_Index_lag1,none,0.0,1,none,no,0
+USD_ZAR_Exchange_Rate_lag1 -> Durban_Monthly_Rainfall_mm_lag1,none,0.0,1,none,no,0
+Total_Port_Cargo_Tonnes_lag1 -> Load_Shedding_Hours_lag1,none,0.0,1,none,no,0
+Avg_Delay_Hours_lag1 -> GDP_Growth_Proxy_lag1,none,0.0,1,none,no,0
+GDP_Growth_Proxy_lag1 -> Load_Shedding_Hours_lag1,none,0.0,1,none,no,0
+Vessel_Wait_Time_Avg_Hrs_lag1 -> Durban_Monthly_Rainfall_mm_lag1,none,0.0,1,none,no,0
+Diesel_Price_RL_lag1 -> USD_ZAR_Exchange_Rate_lag1,none,0.0,1,none,no,0
+Theft_Incidents_lag1 -> Durban_Monthly_Rainfall_mm_lag1,none,0.0,1,none,no,0
+Rail_Market_Share -> Durban_Monthly_Rainfall_mm_lag1,none,0.0,1,none,no,0
+Wagon_Availability_Ratio_lag1 -> Maintenance_Spend_Rm_lag1,none,0.0,1,none,no,0
+Customer_Trust_Index_lag1 -> Rail_Market_Share,none,0.0,1,none,no,0

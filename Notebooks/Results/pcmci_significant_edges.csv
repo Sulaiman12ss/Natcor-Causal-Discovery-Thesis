@@ -1,0 +1,11 @@
+cause,effect,lag,p_value,effect_size
+Avg_Delay_Hours,Load_Shedding_Hours,2,0.00434,-0.2177
+Avg_Delay_Hours,Load_Shedding_Hours,3,0.0,0.4669
+Avg_Delay_Hours,USD_ZAR_Exchange_Rate,3,1e-05,0.3318
+Maintenance_Spend_Rm,Vessel_Wait_Time_Avg_Hrs,3,0.00027,-0.2787
+Load_Shedding_Hours,Vessel_Wait_Time_Avg_Hrs,2,0.02452,0.1735
+Theft_Incidents,Maintenance_Spend_Rm,3,0.0,0.4092
+Durban_Monthly_Rainfall_mm,Rail_Market_Share,1,0.0252,0.1717
+Rail_Market_Share,Maintenance_Spend_Rm,3,0.00419,-0.2199
+Rail_Market_Share,Carbon_Intensity_Score,1,0.02386,-0.1748
+Road_Externality_Proxy,Diesel_Price_RL,3,0.00367,-0.2217

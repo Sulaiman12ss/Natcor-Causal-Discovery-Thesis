@@ -1,0 +1,9 @@
+Algorithm,Parameter,Chosen,F1,Precision,Recall,SHD,Edges
+PC,alpha,0.01,0.5556,0.8333,0.4167,8.0,6
+FCI,alpha,0.1,0.5556,0.8333,0.4167,8.0,6
+GES,lambda_value,3.0,0.96,0.9231,1.0,1.0,13
+DirectLiNGAM,threshold,0.2,0.8462,0.7857,0.9167,4.0,14
+NOTEARS,lambda1,0.01,0.4516,0.3684,0.5833,17.0,19
+Bayesian Network,max_indegree,2.0,0.6957,0.7273,0.6667,7.0,11
+RESIT,n_estimators,500.0,0.8333,0.8333,0.8333,,10
+KCD,sigma,2.0,0.8333,0.8333,0.8333,,10

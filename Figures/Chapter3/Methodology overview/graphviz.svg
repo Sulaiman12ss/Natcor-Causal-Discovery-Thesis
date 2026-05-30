@@ -1,0 +1,318 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1494pt" height="570pt" viewBox="0.00 0.00 1494.00 570.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 566.09)">
+<title>workflow</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-566.09 1489.53,-566.09 1489.53,4 -4,4"/>
+<g id="clust8" class="cluster">
+<title>cluster_legend</title>
+<path fill="white" stroke="#888888" stroke-dasharray="5,2" d="M1379.53,-8C1379.53,-8 1465.53,-8 1465.53,-8 1471.53,-8 1477.53,-14 1477.53,-20 1477.53,-20 1477.53,-495.12 1477.53,-495.12 1477.53,-501.12 1471.53,-507.12 1465.53,-507.12 1465.53,-507.12 1379.53,-507.12 1379.53,-507.12 1373.53,-507.12 1367.53,-501.12 1367.53,-495.12 1367.53,-495.12 1367.53,-20 1367.53,-20 1367.53,-14 1373.53,-8 1379.53,-8"/>
+<text xml:space="preserve" text-anchor="middle" x="1422.53" y="-494.12" font-family="Helvetica,sans-Serif" font-size="10.00">Legend</text>
+</g>
+<!-- d_natcor -->
+<g id="node1" class="node">
+<title>d_natcor</title>
+<polygon fill="#e8f4f8" stroke="black" points="215.07,-487.52 44.01,-487.52 0,-434.72 171.06,-434.72 215.07,-487.52"/>
+<text xml:space="preserve" text-anchor="middle" x="107.53" y="-458.12" font-family="Helvetica,sans-Serif" font-size="10.00">NATCOR dataset</text>
+</g>
+<!-- s3 -->
+<g id="node5" class="node">
+<title>s3</title>
+<path fill="#d6e4f0" stroke="black" d="M819.47,-481.52C819.47,-481.52 743.6,-481.52 743.6,-481.52 737.6,-481.52 731.6,-475.52 731.6,-469.52 731.6,-469.52 731.6,-452.72 731.6,-452.72 731.6,-446.72 737.6,-440.72 743.6,-440.72 743.6,-440.72 819.47,-440.72 819.47,-440.72 825.47,-440.72 831.47,-446.72 831.47,-452.72 831.47,-452.72 831.47,-469.52 831.47,-469.52 831.47,-475.52 825.47,-481.52 819.47,-481.52"/>
+<text xml:space="preserve" text-anchor="middle" x="781.53" y="-464.42" font-family="Helvetica,sans-Serif" font-size="11.00">(3) Time-series</text>
+<text xml:space="preserve" text-anchor="middle" x="781.53" y="-451.22" font-family="Helvetica,sans-Serif" font-size="11.00">data collection</text>
+</g>
+<!-- d_natcor&#45;&gt;s3 -->
+<g id="edge5" class="edge">
+<title>d_natcor-&gt;s3</title>
+<path fill="none" stroke="#333333" d="M143.27,-487.9C169.6,-505.88 207.11,-527.98 244.03,-537.62 342.73,-563.39 608.55,-576.04 703.03,-537.62 727.53,-527.66 748.56,-505.98 762.67,-488.23"/>
+<polygon fill="#333333" stroke="#333333" points="764.29,-490.14 766.62,-483.1 760.41,-487.15 764.29,-490.14"/>
+</g>
+<!-- d_synth -->
+<g id="node2" class="node">
+<title>d_synth</title>
+<polygon fill="#e8f4f8" stroke="black" points="456.94,-487.52 287.67,-487.52 244.13,-434.72 413.4,-434.72 456.94,-487.52"/>
+<text xml:space="preserve" text-anchor="middle" x="350.53" y="-458.12" font-family="Helvetica,sans-Serif" font-size="10.00">Synthetic dataset</text>
+</g>
+<!-- s6 -->
+<g id="node8" class="node">
+<title>s6</title>
+<path fill="#d6e4f0" stroke="black" d="M1128.88,-276.72C1128.88,-276.72 984.19,-276.72 984.19,-276.72 978.19,-276.72 972.19,-270.72 972.19,-264.72 972.19,-264.72 972.19,-247.92 972.19,-247.92 972.19,-241.92 978.19,-235.92 984.19,-235.92 984.19,-235.92 1128.88,-235.92 1128.88,-235.92 1134.88,-235.92 1140.88,-241.92 1140.88,-247.92 1140.88,-247.92 1140.88,-264.72 1140.88,-264.72 1140.88,-270.72 1134.88,-276.72 1128.88,-276.72"/>
+<text xml:space="preserve" text-anchor="middle" x="1056.53" y="-259.62" font-family="Helvetica,sans-Serif" font-size="11.00">(6) Causal discovery + tuning</text>
+<text xml:space="preserve" text-anchor="middle" x="1056.53" y="-246.42" font-family="Helvetica,sans-Serif" font-size="11.00">on synthetic data</text>
+</g>
+<!-- d_synth&#45;&gt;s6 -->
+<g id="edge6" class="edge">
+<title>d_synth-&gt;s6</title>
+<path fill="none" stroke="#333333" d="M420.53,-442.84C487.7,-426.02 591.88,-399.32 681.53,-373.72 789.05,-343.02 912.74,-303.87 987.73,-279.71"/>
+<polygon fill="#333333" stroke="#333333" points="988.38,-282.07 994.29,-277.59 986.88,-277.41 988.38,-282.07"/>
+</g>
+<!-- s1 -->
+<g id="node3" class="node">
+<title>s1</title>
+<path fill="#d6e4f0" stroke="black" d="M557.22,-481.52C557.22,-481.52 497.84,-481.52 497.84,-481.52 491.84,-481.52 485.84,-475.52 485.84,-469.52 485.84,-469.52 485.84,-452.72 485.84,-452.72 485.84,-446.72 491.84,-440.72 497.84,-440.72 497.84,-440.72 557.22,-440.72 557.22,-440.72 563.22,-440.72 569.22,-446.72 569.22,-452.72 569.22,-452.72 569.22,-469.52 569.22,-469.52 569.22,-475.52 563.22,-481.52 557.22,-481.52"/>
+<text xml:space="preserve" text-anchor="middle" x="527.53" y="-464.42" font-family="Helvetica,sans-Serif" font-size="11.00">(1) Problem</text>
+<text xml:space="preserve" text-anchor="middle" x="527.53" y="-451.22" font-family="Helvetica,sans-Serif" font-size="11.00">formulation</text>
+</g>
+<!-- s2 -->
+<g id="node4" class="node">
+<title>s2</title>
+<path fill="#d6e4f0" stroke="black" d="M690.93,-481.52C690.93,-481.52 610.14,-481.52 610.14,-481.52 604.14,-481.52 598.14,-475.52 598.14,-469.52 598.14,-469.52 598.14,-452.72 598.14,-452.72 598.14,-446.72 604.14,-440.72 610.14,-440.72 610.14,-440.72 690.93,-440.72 690.93,-440.72 696.93,-440.72 702.93,-446.72 702.93,-452.72 702.93,-452.72 702.93,-469.52 702.93,-469.52 702.93,-475.52 696.93,-481.52 690.93,-481.52"/>
+<text xml:space="preserve" text-anchor="middle" x="650.53" y="-464.42" font-family="Helvetica,sans-Serif" font-size="11.00">(2) Ground-truth</text>
+<text xml:space="preserve" text-anchor="middle" x="650.53" y="-451.22" font-family="Helvetica,sans-Serif" font-size="11.00">temporal graph</text>
+</g>
+<!-- s1&#45;&gt;s2 -->
+<g id="edge1" class="edge">
+<title>s1-&gt;s2</title>
+<path fill="none" stroke="#333333" d="M569.34,-461.12C576.03,-461.12 582.72,-461.12 589.41,-461.12"/>
+<polygon fill="#333333" stroke="#333333" points="589.37,-463.57 596.37,-461.12 589.37,-458.67 589.37,-463.57"/>
+</g>
+<!-- s2&#45;&gt;s3 -->
+<g id="edge2" class="edge">
+<title>s2-&gt;s3</title>
+<path fill="none" stroke="#333333" d="M703.24,-461.12C709.84,-461.12 716.43,-461.12 723.03,-461.12"/>
+<polygon fill="#333333" stroke="#333333" points="722.86,-463.57 729.86,-461.12 722.86,-458.67 722.86,-463.57"/>
+</g>
+<!-- a2 -->
+<g id="node15" class="node">
+<title>a2</title>
+<polygon fill="none" stroke="black" stroke-dasharray="5,2" points="667.14,-373.72 571.93,-373.72 571.93,-337.72 667.14,-337.72 667.14,-373.72"/>
+<text xml:space="preserve" text-anchor="middle" x="619.53" y="-358.42" font-family="Helvetica,sans-Serif" font-size="9.00">Literature +</text>
+<text xml:space="preserve" text-anchor="middle" x="619.53" y="-347.62" font-family="Helvetica,sans-Serif" font-size="9.00">domain knowledge</text>
+</g>
+<!-- s2&#45;&gt;a2 -->
+<g id="edge19" class="edge">
+<title>s2-&gt;a2</title>
+<path fill="none" stroke="#888888" stroke-dasharray="5,2" d="M644.7,-440.67C638.95,-421.48 630.24,-392.43 624.72,-374.02"/>
+</g>
+<!-- s4 -->
+<g id="node6" class="node">
+<title>s4</title>
+<path fill="#d6e4f0" stroke="black" d="M936.97,-481.52C936.97,-481.52 872.09,-481.52 872.09,-481.52 866.09,-481.52 860.09,-475.52 860.09,-469.52 860.09,-469.52 860.09,-452.72 860.09,-452.72 860.09,-446.72 866.09,-440.72 872.09,-440.72 872.09,-440.72 936.97,-440.72 936.97,-440.72 942.97,-440.72 948.97,-446.72 948.97,-452.72 948.97,-452.72 948.97,-469.52 948.97,-469.52 948.97,-475.52 942.97,-481.52 936.97,-481.52"/>
+<text xml:space="preserve" text-anchor="middle" x="904.53" y="-464.42" font-family="Helvetica,sans-Serif" font-size="11.00">(4) Temporal</text>
+<text xml:space="preserve" text-anchor="middle" x="904.53" y="-451.22" font-family="Helvetica,sans-Serif" font-size="11.00">EDA</text>
+</g>
+<!-- s3&#45;&gt;s4 -->
+<g id="edge3" class="edge">
+<title>s3-&gt;s4</title>
+<path fill="none" stroke="#333333" d="M831.5,-461.12C838.12,-461.12 844.74,-461.12 851.36,-461.12"/>
+<polygon fill="#333333" stroke="#333333" points="851.23,-463.57 858.23,-461.12 851.23,-458.67 851.23,-463.57"/>
+</g>
+<!-- s5 -->
+<g id="node7" class="node">
+<title>s5</title>
+<path fill="#d6e4f0" stroke="black" d="M1078.9,-481.52C1078.9,-481.52 990.17,-481.52 990.17,-481.52 984.17,-481.52 978.17,-475.52 978.17,-469.52 978.17,-469.52 978.17,-452.72 978.17,-452.72 978.17,-446.72 984.17,-440.72 990.17,-440.72 990.17,-440.72 1078.9,-440.72 1078.9,-440.72 1084.9,-440.72 1090.9,-446.72 1090.9,-452.72 1090.9,-452.72 1090.9,-469.52 1090.9,-469.52 1090.9,-475.52 1084.9,-481.52 1078.9,-481.52"/>
+<text xml:space="preserve" text-anchor="middle" x="1034.53" y="-464.42" font-family="Helvetica,sans-Serif" font-size="11.00">(5) Preprocessing</text>
+<text xml:space="preserve" text-anchor="middle" x="1034.53" y="-451.22" font-family="Helvetica,sans-Serif" font-size="11.00">+ lag engineering</text>
+</g>
+<!-- s4&#45;&gt;s5 -->
+<g id="edge4" class="edge">
+<title>s4-&gt;s5</title>
+<path fill="none" stroke="#333333" d="M949.22,-461.12C955.94,-461.12 962.66,-461.12 969.37,-461.12"/>
+<polygon fill="#333333" stroke="#333333" points="969.37,-463.57 976.37,-461.12 969.37,-458.67 969.37,-463.57"/>
+</g>
+<!-- a4 -->
+<g id="node16" class="node">
+<title>a4</title>
+<polygon fill="none" stroke="black" stroke-dasharray="5,2" points="966.63,-373.72 842.44,-373.72 842.44,-337.72 966.63,-337.72 966.63,-373.72"/>
+<text xml:space="preserve" text-anchor="middle" x="904.53" y="-358.42" font-family="Helvetica,sans-Serif" font-size="9.00">Trend, seasonality,</text>
+<text xml:space="preserve" text-anchor="middle" x="904.53" y="-347.62" font-family="Helvetica,sans-Serif" font-size="9.00">ACF / PACF, missingness</text>
+</g>
+<!-- s4&#45;&gt;a4 -->
+<g id="edge20" class="edge">
+<title>s4-&gt;a4</title>
+<path fill="none" stroke="#888888" stroke-dasharray="5,2" d="M904.53,-440.67C904.53,-421.48 904.53,-392.43 904.53,-374.02"/>
+</g>
+<!-- s5&#45;&gt;s6 -->
+<g id="edge7" class="edge">
+<title>s5-&gt;s6</title>
+<path fill="none" stroke="#333333" d="M1036.68,-440.31C1040.61,-404.11 1048.95,-327.2 1053.47,-285.54"/>
+<polygon fill="#333333" stroke="#333333" points="1055.89,-285.94 1054.21,-278.72 1051.02,-285.41 1055.89,-285.94"/>
+</g>
+<!-- s7 -->
+<g id="node9" class="node">
+<title>s7</title>
+<path fill="#d5e8d4" stroke="black" d="M930.87,-276.72C930.87,-276.72 878.2,-276.72 878.2,-276.72 872.2,-276.72 866.2,-270.72 866.2,-264.72 866.2,-264.72 866.2,-247.92 866.2,-247.92 866.2,-241.92 872.2,-235.92 878.2,-235.92 878.2,-235.92 930.87,-235.92 930.87,-235.92 936.87,-235.92 942.87,-241.92 942.87,-247.92 942.87,-247.92 942.87,-264.72 942.87,-264.72 942.87,-270.72 936.87,-276.72 930.87,-276.72"/>
+<text xml:space="preserve" text-anchor="middle" x="904.53" y="-259.62" font-family="Helvetica,sans-Serif" font-size="11.00">(7) Causal</text>
+<text xml:space="preserve" text-anchor="middle" x="904.53" y="-246.42" font-family="Helvetica,sans-Serif" font-size="11.00">discovery</text>
+</g>
+<!-- s6&#45;&gt;s7 -->
+<g id="edge11" class="edge">
+<title>s6-&gt;s7</title>
+<path fill="none" stroke="#333333" d="M971.92,-271.42C965.02,-271.11 958.13,-270.42 951.23,-269.34"/>
+<polygon fill="#333333" stroke="#333333" points="951.94,-266.98 944.62,-268.18 951.09,-271.81 951.94,-266.98"/>
+</g>
+<!-- a6 -->
+<g id="node17" class="node">
+<title>a6</title>
+<polygon fill="none" stroke="black" stroke-dasharray="5,2" points="1080.38,-166.28 990.69,-166.28 990.69,-130.28 1080.38,-130.28 1080.38,-166.28"/>
+<text xml:space="preserve" text-anchor="middle" x="1035.53" y="-150.98" font-family="Helvetica,sans-Serif" font-size="9.00">Precision, Recall,</text>
+<text xml:space="preserve" text-anchor="middle" x="1035.53" y="-140.18" font-family="Helvetica,sans-Serif" font-size="9.00">F1, SHD</text>
+</g>
+<!-- s6&#45;&gt;a6 -->
+<g id="edge21" class="edge">
+<title>s6-&gt;a6</title>
+<path fill="none" stroke="#888888" stroke-dasharray="5,2" d="M1052.68,-235.87C1048.75,-216.02 1042.71,-185.5 1038.95,-166.5"/>
+</g>
+<!-- s7&#45;&gt;s6 -->
+<!-- s8 -->
+<g id="node10" class="node">
+<title>s8</title>
+<path fill="#d5e8d4" stroke="black" d="M825.49,-276.72C825.49,-276.72 727.58,-276.72 727.58,-276.72 721.58,-276.72 715.58,-270.72 715.58,-264.72 715.58,-264.72 715.58,-247.92 715.58,-247.92 715.58,-241.92 721.58,-235.92 727.58,-235.92 727.58,-235.92 825.49,-235.92 825.49,-235.92 831.49,-235.92 837.49,-241.92 837.49,-247.92 837.49,-247.92 837.49,-264.72 837.49,-264.72 837.49,-270.72 831.49,-276.72 825.49,-276.72"/>
+<text xml:space="preserve" text-anchor="middle" x="776.53" y="-259.62" font-family="Helvetica,sans-Serif" font-size="11.00">(8) Four-pillar</text>
+<text xml:space="preserve" text-anchor="middle" x="776.53" y="-246.42" font-family="Helvetica,sans-Serif" font-size="11.00">robustness protocol</text>
+</g>
+<!-- s7&#45;&gt;s8 -->
+<g id="edge12" class="edge">
+<title>s7-&gt;s8</title>
+<path fill="none" stroke="#333333" d="M865.8,-269.24C859.18,-270.49 852.55,-271.24 845.93,-271.51"/>
+<polygon fill="#333333" stroke="#333333" points="846.03,-269.06 839.05,-271.57 846.07,-273.96 846.03,-269.06"/>
+</g>
+<!-- a7 -->
+<g id="node18" class="node">
+<title>a7</title>
+<polygon fill="none" stroke="black" stroke-dasharray="5,2" points="961.37,-174.92 839.7,-174.92 839.7,-121.64 961.37,-121.64 961.37,-174.92"/>
+<text xml:space="preserve" text-anchor="middle" x="900.53" y="-161.78" font-family="Helvetica,sans-Serif" font-size="9.00">GES, FCI, PC,</text>
+<text xml:space="preserve" text-anchor="middle" x="900.53" y="-150.98" font-family="Helvetica,sans-Serif" font-size="9.00">DirectLiNGAM, BN-HC,</text>
+<text xml:space="preserve" text-anchor="middle" x="900.53" y="-140.18" font-family="Helvetica,sans-Serif" font-size="9.00">NOTEARS, RESIT, KCD,</text>
+<text xml:space="preserve" text-anchor="middle" x="900.53" y="-129.38" font-family="Helvetica,sans-Serif" font-size="9.00">PCMCI+</text>
+</g>
+<!-- s7&#45;&gt;a7 -->
+<g id="edge22" class="edge">
+<title>s7-&gt;a7</title>
+<path fill="none" stroke="#888888" stroke-dasharray="5,2" d="M903.8,-235.87C903.16,-218.89 902.23,-194.11 901.52,-175.4"/>
+</g>
+<!-- s8&#45;&gt;s7 -->
+<!-- s9 -->
+<g id="node11" class="node">
+<title>s9</title>
+<path fill="#d5e8d4" stroke="black" d="M674.3,-276.72C674.3,-276.72 564.77,-276.72 564.77,-276.72 558.77,-276.72 552.77,-270.72 552.77,-264.72 552.77,-264.72 552.77,-247.92 552.77,-247.92 552.77,-241.92 558.77,-235.92 564.77,-235.92 564.77,-235.92 674.3,-235.92 674.3,-235.92 680.3,-235.92 686.3,-241.92 686.3,-247.92 686.3,-247.92 686.3,-264.72 686.3,-264.72 686.3,-270.72 680.3,-276.72 674.3,-276.72"/>
+<text xml:space="preserve" text-anchor="middle" x="619.53" y="-259.62" font-family="Helvetica,sans-Serif" font-size="11.00">(9) Consolidated DAG</text>
+<text xml:space="preserve" text-anchor="middle" x="619.53" y="-246.42" font-family="Helvetica,sans-Serif" font-size="11.00">+ interpretation</text>
+</g>
+<!-- s8&#45;&gt;s9 -->
+<g id="edge13" class="edge">
+<title>s8-&gt;s9</title>
+<path fill="none" stroke="#333333" d="M715.12,-270.9C708.45,-271.46 701.79,-271.7 695.13,-271.6"/>
+<polygon fill="#333333" stroke="#333333" points="695.28,-269.15 688.2,-271.35 695.11,-274.05 695.28,-269.15"/>
+</g>
+<!-- a8 -->
+<g id="node19" class="node">
+<title>a8</title>
+<polygon fill="none" stroke="black" stroke-dasharray="5,2" points="810.64,-174.92 704.43,-174.92 704.43,-121.64 810.64,-121.64 810.64,-174.92"/>
+<text xml:space="preserve" text-anchor="middle" x="757.53" y="-161.78" font-family="Helvetica,sans-Serif" font-size="9.00">Bootstrap,</text>
+<text xml:space="preserve" text-anchor="middle" x="757.53" y="-150.98" font-family="Helvetica,sans-Serif" font-size="9.00">Weighted consensus,</text>
+<text xml:space="preserve" text-anchor="middle" x="757.53" y="-140.18" font-family="Helvetica,sans-Serif" font-size="9.00">Temporal split,</text>
+<text xml:space="preserve" text-anchor="middle" x="757.53" y="-129.38" font-family="Helvetica,sans-Serif" font-size="9.00">PCMCI+ reference</text>
+</g>
+<!-- s8&#45;&gt;a8 -->
+<g id="edge23" class="edge">
+<title>s8-&gt;a8</title>
+<path fill="none" stroke="#888888" stroke-dasharray="5,2" d="M773.05,-235.87C770.01,-218.89 765.57,-194.11 762.21,-175.4"/>
+</g>
+<!-- s9&#45;&gt;s8 -->
+<!-- s10 -->
+<g id="node12" class="node">
+<title>s10</title>
+<path fill="#ffe6cc" stroke="black" d="M663.9,-168.68C663.9,-168.68 575.17,-168.68 575.17,-168.68 569.17,-168.68 563.17,-162.68 563.17,-156.68 563.17,-156.68 563.17,-139.88 563.17,-139.88 563.17,-133.88 569.17,-127.88 575.17,-127.88 575.17,-127.88 663.9,-127.88 663.9,-127.88 669.9,-127.88 675.9,-133.88 675.9,-139.88 675.9,-139.88 675.9,-156.68 675.9,-156.68 675.9,-162.68 669.9,-168.68 663.9,-168.68"/>
+<text xml:space="preserve" text-anchor="middle" x="619.53" y="-151.58" font-family="Helvetica,sans-Serif" font-size="11.00">(10) Causal effect</text>
+<text xml:space="preserve" text-anchor="middle" x="619.53" y="-138.38" font-family="Helvetica,sans-Serif" font-size="11.00">estimation</text>
+</g>
+<!-- s9&#45;&gt;s10 -->
+<g id="edge14" class="edge">
+<title>s9-&gt;s10</title>
+<path fill="none" stroke="#333333" d="M619.53,-235.87C619.53,-219.46 619.53,-195.75 619.53,-177.29"/>
+<polygon fill="#333333" stroke="#333333" points="621.98,-177.48 619.53,-170.48 617.08,-177.48 621.98,-177.48"/>
+</g>
+<!-- s11 -->
+<g id="node13" class="node">
+<title>s11</title>
+<path fill="#ffe6cc" stroke="black" d="M1195.88,-168.68C1195.88,-168.68 1121.19,-168.68 1121.19,-168.68 1115.19,-168.68 1109.19,-162.68 1109.19,-156.68 1109.19,-156.68 1109.19,-139.88 1109.19,-139.88 1109.19,-133.88 1115.19,-127.88 1121.19,-127.88 1121.19,-127.88 1195.88,-127.88 1195.88,-127.88 1201.88,-127.88 1207.88,-133.88 1207.88,-139.88 1207.88,-139.88 1207.88,-156.68 1207.88,-156.68 1207.88,-162.68 1201.88,-168.68 1195.88,-168.68"/>
+<text xml:space="preserve" text-anchor="middle" x="1158.53" y="-151.58" font-family="Helvetica,sans-Serif" font-size="11.00">(11) Refutation</text>
+<text xml:space="preserve" text-anchor="middle" x="1158.53" y="-138.38" font-family="Helvetica,sans-Serif" font-size="11.00">tests</text>
+</g>
+<!-- s10&#45;&gt;s11 -->
+<!-- s10&#45;&gt;s11 -->
+<g id="edge17" class="edge">
+<title>s10-&gt;s11</title>
+<path fill="none" stroke="#333333" d="M638.93,-168.91C655.67,-185.11 681.43,-206.41 708.87,-215.59 786.07,-241.41 998.45,-242.71 1075.2,-215.59 1098.27,-207.44 1119.63,-189.89 1134.95,-174.76"/>
+<polygon fill="#333333" stroke="#333333" points="1136.5,-176.68 1139.66,-169.97 1133.01,-173.24 1136.5,-176.68"/>
+</g>
+<!-- a10 -->
+<g id="node20" class="node">
+<title>a10</title>
+<polygon fill="none" stroke="black" stroke-dasharray="5,2" points="673.87,-55.24 565.2,-55.24 565.2,-12.76 673.87,-12.76 673.87,-55.24"/>
+<text xml:space="preserve" text-anchor="middle" x="619.53" y="-42.1" font-family="Helvetica,sans-Serif" font-size="9.00">DML (cross-fitted RF),</text>
+<text xml:space="preserve" text-anchor="middle" x="619.53" y="-31.3" font-family="Helvetica,sans-Serif" font-size="9.00">OLS (HC3),</text>
+<text xml:space="preserve" text-anchor="middle" x="619.53" y="-20.5" font-family="Helvetica,sans-Serif" font-size="9.00">Dist. Lag Model</text>
+</g>
+<!-- s10&#45;&gt;a10 -->
+<g id="edge24" class="edge">
+<title>s10-&gt;a10</title>
+<path fill="none" stroke="#888888" stroke-dasharray="5,2" d="M619.53,-127.47C619.53,-107.19 619.53,-75.85 619.53,-55.37"/>
+</g>
+<!-- s12 -->
+<g id="node14" class="node">
+<title>s12</title>
+<path fill="#ffe6cc" stroke="black" d="M1334.37,-168.68C1334.37,-168.68 1248.7,-168.68 1248.7,-168.68 1242.7,-168.68 1236.7,-162.68 1236.7,-156.68 1236.7,-156.68 1236.7,-139.88 1236.7,-139.88 1236.7,-133.88 1242.7,-127.88 1248.7,-127.88 1248.7,-127.88 1334.37,-127.88 1334.37,-127.88 1340.37,-127.88 1346.37,-133.88 1346.37,-139.88 1346.37,-139.88 1346.37,-156.68 1346.37,-156.68 1346.37,-162.68 1340.37,-168.68 1334.37,-168.68"/>
+<text xml:space="preserve" text-anchor="middle" x="1291.53" y="-151.58" font-family="Helvetica,sans-Serif" font-size="11.00">(12) Tiered effect</text>
+<text xml:space="preserve" text-anchor="middle" x="1291.53" y="-138.38" font-family="Helvetica,sans-Serif" font-size="11.00">estimates</text>
+</g>
+<!-- s11&#45;&gt;s12 -->
+<!-- s11&#45;&gt;s12 -->
+<g id="edge18" class="edge">
+<title>s11-&gt;s12</title>
+<path fill="none" stroke="#333333" d="M1208.15,-162.59C1214.79,-163.37 1221.43,-163.69 1228.08,-163.55"/>
+<polygon fill="#333333" stroke="#333333" points="1228.11,-166 1234.98,-163.2 1227.86,-161.11 1228.11,-166"/>
+</g>
+<!-- a11 -->
+<g id="node21" class="node">
+<title>a11</title>
+<polygon fill="none" stroke="black" stroke-dasharray="5,2" points="1346.64,-60.64 1236.43,-60.64 1236.43,-7.36 1346.64,-7.36 1346.64,-60.64"/>
+<text xml:space="preserve" text-anchor="middle" x="1291.53" y="-47.5" font-family="Helvetica,sans-Serif" font-size="9.00">Placebo permutation,</text>
+<text xml:space="preserve" text-anchor="middle" x="1291.53" y="-36.7" font-family="Helvetica,sans-Serif" font-size="9.00">Alt lag specification,</text>
+<text xml:space="preserve" text-anchor="middle" x="1291.53" y="-25.9" font-family="Helvetica,sans-Serif" font-size="9.00">Rand. common cause,</text>
+<text xml:space="preserve" text-anchor="middle" x="1291.53" y="-15.1" font-family="Helvetica,sans-Serif" font-size="9.00">Subset-by-period</text>
+</g>
+<!-- s11&#45;&gt;a11 -->
+<g id="edge25" class="edge">
+<title>s11-&gt;a11</title>
+<path fill="none" stroke="#888888" stroke-dasharray="5,2" d="M1182.01,-127.47C1203.93,-108.96 1236.79,-81.22 1260.8,-60.95"/>
+</g>
+<!-- a2&#45;&gt;s9 -->
+<!-- a4&#45;&gt;s7 -->
+<!-- a11&#45;&gt;s12 -->
+<!-- L1 -->
+<g id="node22" class="node">
+<title>L1</title>
+<path fill="#d6e4f0" stroke="black" d="M1448.51,-479.12C1448.51,-479.12 1396.56,-479.12 1396.56,-479.12 1390.56,-479.12 1384.56,-473.12 1384.56,-467.12 1384.56,-467.12 1384.56,-455.12 1384.56,-455.12 1384.56,-449.12 1390.56,-443.12 1396.56,-443.12 1396.56,-443.12 1448.51,-443.12 1448.51,-443.12 1454.51,-443.12 1460.51,-449.12 1460.51,-455.12 1460.51,-455.12 1460.51,-467.12 1460.51,-467.12 1460.51,-473.12 1454.51,-479.12 1448.51,-479.12"/>
+<text xml:space="preserve" text-anchor="middle" x="1422.53" y="-458.42" font-family="Helvetica,sans-Serif" font-size="9.00">Phase 1: Setup</text>
+</g>
+<!-- L2 -->
+<g id="node23" class="node">
+<title>L2</title>
+<path fill="#d5e8d4" stroke="black" d="M1456.5,-373.72C1456.5,-373.72 1388.57,-373.72 1388.57,-373.72 1382.57,-373.72 1376.57,-367.72 1376.57,-361.72 1376.57,-361.72 1376.57,-349.72 1376.57,-349.72 1376.57,-343.72 1382.57,-337.72 1388.57,-337.72 1388.57,-337.72 1456.5,-337.72 1456.5,-337.72 1462.5,-337.72 1468.5,-343.72 1468.5,-349.72 1468.5,-349.72 1468.5,-361.72 1468.5,-361.72 1468.5,-367.72 1462.5,-373.72 1456.5,-373.72"/>
+<text xml:space="preserve" text-anchor="middle" x="1422.53" y="-353.02" font-family="Helvetica,sans-Serif" font-size="9.00">Phase 2: Discovery</text>
+</g>
+<!-- L1&#45;&gt;L2 -->
+<!-- L3 -->
+<g id="node24" class="node">
+<title>L3</title>
+<path fill="#ffe6cc" stroke="black" d="M1456.76,-274.32C1456.76,-274.32 1388.31,-274.32 1388.31,-274.32 1382.31,-274.32 1376.31,-268.32 1376.31,-262.32 1376.31,-262.32 1376.31,-250.32 1376.31,-250.32 1376.31,-244.32 1382.31,-238.32 1388.31,-238.32 1388.31,-238.32 1456.76,-238.32 1456.76,-238.32 1462.76,-238.32 1468.76,-244.32 1468.76,-250.32 1468.76,-250.32 1468.76,-262.32 1468.76,-262.32 1468.76,-268.32 1462.76,-274.32 1456.76,-274.32"/>
+<text xml:space="preserve" text-anchor="middle" x="1422.53" y="-253.62" font-family="Helvetica,sans-Serif" font-size="9.00">Phase 3: Effect est.</text>
+</g>
+<!-- L2&#45;&gt;L3 -->
+<!-- L4 -->
+<g id="node25" class="node">
+<title>L4</title>
+<polygon fill="#e8f4f8" stroke="black" points="1469.45,-166.28 1394.82,-166.28 1375.62,-130.28 1450.25,-130.28 1469.45,-166.28"/>
+<text xml:space="preserve" text-anchor="middle" x="1422.53" y="-145.58" font-family="Helvetica,sans-Serif" font-size="9.00">Data input</text>
+</g>
+<!-- L3&#45;&gt;L4 -->
+<!-- L5 -->
+<g id="node26" class="node">
+<title>L5</title>
+<polygon fill="none" stroke="black" stroke-dasharray="5,2" points="1451.25,-52 1393.82,-52 1393.82,-16 1451.25,-16 1451.25,-52"/>
+<text xml:space="preserve" text-anchor="middle" x="1422.53" y="-31.3" font-family="Helvetica,sans-Serif" font-size="9.00">Annotation</text>
+</g>
+<!-- L4&#45;&gt;L5 -->
+</g>
+</svg>

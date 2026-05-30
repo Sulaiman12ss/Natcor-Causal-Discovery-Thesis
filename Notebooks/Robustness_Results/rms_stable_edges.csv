@@ -1,0 +1,19 @@
+Algorithm,Edge,Count
+KCD,Avg_Delay_Hours_lag1 -> Rail_Market_Share,91
+DirectLiNGAM,Durban_Monthly_Rainfall_mm_lag1 -> Rail_Market_Share,76
+GES,Durban_Monthly_Rainfall_mm_lag1 -> Rail_Market_Share,87
+KCD,Durban_Monthly_Rainfall_mm_lag1 -> Rail_Market_Share,94
+RESIT,Durban_Monthly_Rainfall_mm_lag1 -> Rail_Market_Share,82
+KCD,GDP_Growth_Proxy_lag1 -> Rail_Market_Share,91
+RESIT,GDP_Growth_Proxy_lag1 -> Rail_Market_Share,92
+KCD,Load_Shedding_Hours_lag1 -> Rail_Market_Share,98
+KCD,Maintenance_Spend_Rm_lag1 -> Rail_Market_Share,99
+RESIT,Rail_Market_Share -> Avg_Delay_Hours_lag1,71
+RESIT,Rail_Market_Share -> Maintenance_Spend_Rm_lag1,92
+KCD,Rail_Market_Share -> Theft_Incidents_lag1,86
+RESIT,Theft_Incidents_lag1 -> Rail_Market_Share,73
+KCD,Total_Port_Cargo_Tonnes_lag1 -> Rail_Market_Share,93
+RESIT,Total_Port_Cargo_Tonnes_lag1 -> Rail_Market_Share,84
+GES,USD_ZAR_Exchange_Rate_lag1 -> Rail_Market_Share,84
+NOTEARS,USD_ZAR_Exchange_Rate_lag1 -> Rail_Market_Share,70
+RESIT,Wagon_Availability_Ratio_lag1 -> Rail_Market_Share,73

@@ -1,0 +1,18 @@
+Layer,Edge,DML θ,Placebo,Alt lag,Rand CC,Periods,Refut passes
+candidate,Load_Shedding_Hours_lag1 -> Maintenance_Spend_Rm_lag1,0.2174,✓,✓,✓,✓,4
+candidate,Theft_Incidents_lag1 -> Vessel_Wait_Time_Avg_Hrs_lag1,-0.0102,✓,✓,✓,✗,3
+candidate,Customer_Trust_Index_lag1 -> Vessel_Wait_Time_Avg_Hrs_lag1,0.0335,✓,✓,✓,✗,3
+candidate,Vessel_Wait_Time_Avg_Hrs_lag1 -> Load_Shedding_Hours_lag1,-2.6338,✓,✓,✓,✗,3
+candidate,Customer_Trust_Index_lag1 -> Wagon_Availability_Ratio_lag1,0.0001,✓,✗,✓,✓,3
+candidate,GDP_Growth_Proxy_lag1 -> USD_ZAR_Exchange_Rate_lag1,-2.0097,✓,✗,✓,✓,3
+candidate,Loco_Availability_Ratio_lag1 -> USD_ZAR_Exchange_Rate_lag1,3.5376,✓,✓,✗,✗,2
+candidate,Avg_Delay_Hours_lag1 -> Vessel_Wait_Time_Avg_Hrs_lag1,0.0009,✗,✗,✗,✓,1
+strong,Durban_Monthly_Rainfall_mm_lag1 -> Rail_Market_Share,0.0,✓,✓,✓,✓,4
+strong,USD_ZAR_Exchange_Rate_lag1 -> Vessel_Wait_Time_Avg_Hrs_lag1,1.7353,✓,✓,✓,✓,4
+strong,USD_ZAR_Exchange_Rate_lag1 -> Diesel_Price_RL_lag1,-0.2127,✓,✓,✓,✓,4
+strong,Theft_Incidents_lag1 -> Wagon_Availability_Ratio_lag1,-0.0003,✓,✓,✓,✓,4
+strong,Wagon_Availability_Ratio_lag1 -> Theft_Incidents_lag1,-2194.3398,✓,✓,✓,✓,4
+strong,Vessel_Wait_Time_Avg_Hrs_lag1 -> Diesel_Price_RL_lag1,0.0313,✓,✓,✗,✓,3
+strong,Vessel_Wait_Time_Avg_Hrs_lag1 -> USD_ZAR_Exchange_Rate_lag1,0.0781,✓,✓,✗,✓,3
+strong,Rail_Market_Share -> Carbon_Intensity_Score,-71.1219,✓,N/A,✓,✓,3
+strong,Customer_Trust_Index_lag1 -> Durban_Monthly_Rainfall_mm_lag1,1.9776,✓,✓,✗,✓,3

@@ -1,0 +1,27 @@
+Edge,Stable in,Weighted vote,% of max
+Load_Shedding_Hours_lag1 -> Maintenance_Spend_Rm_lag1,"GES, PC, NOTEARS",1.847,49.2
+Durban_Monthly_Rainfall_mm_lag1 -> Rail_Market_Share,"GES, DirectLiNGAM",1.709,45.5
+Load_Shedding_Hours_lag1 -> Diesel_Price_RL_lag1,"GES, DirectLiNGAM",1.709,45.5
+Theft_Incidents_lag1 -> USD_ZAR_Exchange_Rate_lag1,"GES, DirectLiNGAM",1.709,45.5
+Loco_Availability_Ratio_lag1 -> Diesel_Price_RL_lag1,"GES, NOTEARS",1.291,34.4
+Loco_Availability_Ratio_lag1 -> USD_ZAR_Exchange_Rate_lag1,"GES, NOTEARS",1.291,34.4
+USD_ZAR_Exchange_Rate_lag1 -> Rail_Market_Share,"GES, NOTEARS",1.291,34.4
+Wagon_Availability_Ratio_lag1 -> Loco_Availability_Ratio_lag1,"GES, NOTEARS",1.291,34.4
+Wagon_Availability_Ratio_lag1 -> Theft_Incidents_lag1,"GES, NOTEARS",1.291,34.4
+Customer_Trust_Index_lag1 -> Wagon_Availability_Ratio_lag1,GES,0.923,24.6
+Total_Port_Cargo_Tonnes_lag1 -> Diesel_Price_RL_lag1,GES,0.923,24.6
+Customer_Trust_Index_lag1 -> Avg_Delay_Hours_lag1,DirectLiNGAM,0.786,20.9
+Customer_Trust_Index_lag1 -> USD_ZAR_Exchange_Rate_lag1,DirectLiNGAM,0.786,20.9
+Load_Shedding_Hours_lag1 -> Customer_Trust_Index_lag1,DirectLiNGAM,0.786,20.9
+Loco_Availability_Ratio_lag1 -> Wagon_Availability_Ratio_lag1,DirectLiNGAM,0.786,20.9
+Theft_Incidents_lag1 -> Loco_Availability_Ratio_lag1,DirectLiNGAM,0.786,20.9
+Theft_Incidents_lag1 -> Wagon_Availability_Ratio_lag1,DirectLiNGAM,0.786,20.9
+Durban_Monthly_Rainfall_mm_lag1 -> Maintenance_Spend_Rm_lag1,PC,0.556,14.8
+Customer_Trust_Index_lag1 -> GDP_Growth_Proxy_lag1,NOTEARS,0.368,9.8
+Customer_Trust_Index_lag1 -> Load_Shedding_Hours_lag1,NOTEARS,0.368,9.8
+Customer_Trust_Index_lag1 -> Total_Port_Cargo_Tonnes_lag1,NOTEARS,0.368,9.8
+Diesel_Price_RL_lag1 -> Total_Port_Cargo_Tonnes_lag1,NOTEARS,0.368,9.8
+Loco_Availability_Ratio_lag1 -> Theft_Incidents_lag1,NOTEARS,0.368,9.8
+USD_ZAR_Exchange_Rate_lag1 -> GDP_Growth_Proxy_lag1,NOTEARS,0.368,9.8
+USD_ZAR_Exchange_Rate_lag1 -> Theft_Incidents_lag1,NOTEARS,0.368,9.8
+USD_ZAR_Exchange_Rate_lag1 -> Total_Port_Cargo_Tonnes_lag1,NOTEARS,0.368,9.8

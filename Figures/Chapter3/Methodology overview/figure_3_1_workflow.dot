@@ -1,0 +1,169 @@
+digraph workflow {
+    rankdir   = TB;
+    bgcolor   = "white";
+    fontname  = "Helvetica";
+    splines   = spline;
+    nodesep   = 0.40;
+    ranksep   = 0.85;
+
+    edge [
+        fontname  = "Helvetica",
+        fontsize  = 9,
+        color     = "#333333",
+        arrowsize = 0.7
+    ];
+
+
+    node [
+        shape     = parallelogram,
+        style     = "filled",
+        fillcolor = "#E8F4F8",
+        fontname  = "Helvetica",
+        fontsize  = 10,
+        margin    = "0.18,0.10"
+    ];
+
+    d_natcor [label = "NATCOR dataset"];
+    d_synth  [label = "Synthetic dataset"];
+
+    { rank = same; d_natcor; d_synth; }
+
+
+    // Phase 1 — setup (blue)
+    node [
+        shape     = box,
+        style     = "rounded,filled",
+        fillcolor = "#D6E4F0",
+        fontsize  = 11,
+        margin    = "0.18,0.10"
+    ];
+
+    s1 [label = "(1) Problem\nformulation"];
+    s2 [label = "(2) Ground-truth\ntemporal graph"];
+    s3 [label = "(3) Time-series\ndata collection"];
+    s4 [label = "(4) Temporal\nEDA"];
+    s5 [label = "(5) Preprocessing\n+ lag engineering"];
+    s6 [label = "(6) Causal discovery + tuning\non synthetic data"];
+
+    // Phase 2 — causal discovery (green)
+    node [ fillcolor = "#D5E8D4" ];
+
+    s7 [label = "(7) Causal\ndiscovery"];
+    s8 [label = "(8) Four-pillar\nrobustness protocol"];
+    s9 [label = "(9) Consolidated DAG\n+ interpretation"];
+
+    // Phase 3 — effect estimation (warm orange)
+    node [ fillcolor = "#FFE6CC" ];
+
+    s10 [label = "(10) Causal effect\nestimation"];
+    s11 [label = "(11) Refutation\ntests"];
+    s12 [label = "(12) Tiered effect\nestimates"];
+
+
+    node [
+        shape     = box,
+        style     = "dashed",
+        fillcolor = "white",
+        fontsize  = 9,
+        margin    = "0.14,0.07"
+    ];
+
+    a2  [label = "Literature +\ndomain knowledge"];
+    a4  [label = "Trend, seasonality,\nACF / PACF, missingness"];
+    a6  [label = "Precision, Recall,\nF1, SHD"];
+    a7  [label = "GES, FCI, PC,\nDirectLiNGAM, BN-HC,\nNOTEARS, RESIT, KCD,\nPCMCI+"];
+    a8  [label = "Bootstrap,\nWeighted consensus,\nTemporal split,\nPCMCI+ reference"];
+    a10 [label = "DML (cross-fitted RF),\nOLS (HC3),\nDist. Lag Model"];
+    a11 [label = "Placebo permutation,\nAlt lag specification,\nRand. common cause,\nSubset-by-period"];
+
+
+    s1 -> s2 [weight = 10];
+    s2 -> s3 [weight = 10];
+    s3 -> s4 [weight = 10];
+    s4 -> s5 [weight = 10];
+    { rank = same; s1; s2; s3; s4; s5; }
+
+
+    d_natcor -> s3 [constraint = false];
+    d_synth  -> s6 [constraint = false];
+
+
+    s5 -> s6;
+
+
+    edge [style = invis];
+    s9 -> s8 -> s7 -> s6;
+    edge [style = solid, color = "#333333"];
+
+    s6 -> s7 [constraint = false];
+    s7 -> s8 [constraint = false];
+    s8 -> s9 [constraint = false];
+
+    { rank = same; s6; s7; s8; s9; }
+
+
+    s9 -> s10 [weight = 10];
+
+    edge [style = invis];
+    s10 -> s11 -> s12;
+    edge [style = solid, color = "#333333"];
+
+    s10 -> s11 [weight = 10];
+    s11 -> s12 [constraint = false];
+
+    { rank = same; s10; s11; s12; }
+
+
+    edge [style = dashed, arrowhead = none, color = "#888888"];
+    s2  -> a2;
+    s4  -> a4;
+    s6  -> a6;
+    s7  -> a7;
+    s8  -> a8;
+    s10 -> a10;
+    s11 -> a11;
+
+    { rank = same; a2; a4; }
+    { rank = same; a6; a7; a8; }
+    { rank = same; a10; a11; }
+
+
+    edge [style = invis, weight = 5];
+    a2  -> s9;
+    a4  -> s7;
+    a11 -> s12;
+    edge [style = dashed, arrowhead = none, color = "#888888"];
+
+
+    subgraph cluster_legend {
+        label    = "Legend";
+        fontsize = 10;
+        style    = "rounded,dashed";
+        color    = "#888888";
+
+        L1 [label = "Phase 1: Setup",
+            shape = box, style = "rounded,filled",
+            fillcolor = "#D6E4F0",
+            fontsize = 9, margin = "0.10,0.05"];
+        L2 [label = "Phase 2: Discovery",
+            shape = box, style = "rounded,filled",
+            fillcolor = "#D5E8D4",
+            fontsize = 9, margin = "0.10,0.05"];
+        L3 [label = "Phase 3: Effect est.",
+            shape = box, style = "rounded,filled",
+            fillcolor = "#FFE6CC",
+            fontsize = 9, margin = "0.10,0.05"];
+        L4 [label = "Data input",
+            shape = parallelogram, style = "filled",
+            fillcolor = "#E8F4F8",
+            fontsize = 9, margin = "0.10,0.05"];
+        L5 [label = "Annotation",
+            shape = box, style = "dashed",
+            fontsize = 9, margin = "0.10,0.05"];
+
+        L1 -> L2 [style = invis];
+        L2 -> L3 [style = invis];
+        L3 -> L4 [style = invis];
+        L4 -> L5 [style = invis];
+    }
+}

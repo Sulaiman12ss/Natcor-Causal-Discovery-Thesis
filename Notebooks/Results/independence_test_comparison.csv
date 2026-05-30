@@ -1,0 +1,4 @@
+Test,Edges,Precision,Recall,SHD,Note,F1
+fisherz,6,0.8333,0.4167,8,Linear-Gaussian; default for continuous,0.5556
+chisq,10,0.2,0.1667,18,3-quantile-binned data (binning bias),0.1818
+kci,6,0.8333,0.4167,8,Kernel-based; no parametric assumption,0.5556

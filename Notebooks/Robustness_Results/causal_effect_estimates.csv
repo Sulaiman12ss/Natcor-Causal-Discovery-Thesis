@@ -1,0 +1,19 @@
+Layer,Edge,Controls,DML θ,DML CI,DML p,FDR q,OLS θ,DLM total,Sign agree
+candidate,Avg_Delay_Hours_lag1 -> Vessel_Wait_Time_Avg_Hrs_lag1,"Customer_Trust_Index_lag1, Theft_Incidents_lag1, USD_ZAR_Exchange_Rate_lag1",-0.0018,"[-0.008, +0.005]",0.594,0.629,0.0157,0.0196,no
+candidate,Customer_Trust_Index_lag1 -> Vessel_Wait_Time_Avg_Hrs_lag1,"Avg_Delay_Hours_lag1, USD_ZAR_Exchange_Rate_lag1, Theft_Incidents_lag1",0.0599,"[-0.015, +0.135]",0.119,0.142,-0.3239,-0.3277,no
+candidate,Customer_Trust_Index_lag1 -> Wagon_Availability_Ratio_lag1,none,0.0047,"[+0.004, +0.005]",0.000***,0.000***,0.0047,0.0046,yes
+candidate,GDP_Growth_Proxy_lag1 -> USD_ZAR_Exchange_Rate_lag1,none,-8.356,"[-10.482, -6.230]",0.000***,0.000***,-8.356,-8.5125,yes
+candidate,Load_Shedding_Hours_lag1 -> Maintenance_Spend_Rm_lag1,none,0.1876,"[+0.112, +0.263]",0.000***,0.000***,0.1876,0.1938,yes
+candidate,Loco_Availability_Ratio_lag1 -> USD_ZAR_Exchange_Rate_lag1,GDP_Growth_Proxy_lag1,0.5738,"[-0.907, +2.054]",0.449,0.505,-26.6482,-27.0406,no
+candidate,Theft_Incidents_lag1 -> Vessel_Wait_Time_Avg_Hrs_lag1,"Customer_Trust_Index_lag1, Avg_Delay_Hours_lag1, USD_ZAR_Exchange_Rate_lag1",-0.0072,"[-0.014, -0.001]",0.034**,0.047**,-0.0427,-0.0487,yes
+candidate,Vessel_Wait_Time_Avg_Hrs_lag1 -> Diesel_Price_RL_lag1,USD_ZAR_Exchange_Rate_lag1,0.4903,"[+0.385, +0.596]",0.000***,0.000***,0.4479,0.4668,yes
+candidate,Vessel_Wait_Time_Avg_Hrs_lag1 -> Load_Shedding_Hours_lag1,none,12.6346,"[+9.930, +15.339]",0.000***,0.000***,12.6346,12.7006,yes
+strong,Customer_Trust_Index_lag1 -> Durban_Monthly_Rainfall_mm_lag1,none,0.0171,"[-0.447, +0.481]",0.943,0.943,0.0171,0.0122,yes
+strong,Durban_Monthly_Rainfall_mm_lag1 -> Rail_Market_Share,Customer_Trust_Index_lag1,0.0003,"[+0.000, +0.000]",0.000***,0.000***,0.0002,0.0002,yes
+strong,Loco_Availability_Ratio_lag1 -> Wagon_Availability_Ratio_lag1,none,1.1393,"[+1.116, +1.163]",0.000***,0.000***,1.1393,1.1428,yes
+strong,Rail_Market_Share -> Carbon_Intensity_Score,none,-73.6657,"[-75.114, -72.217]",0.000***,0.000***,-73.6657,N/A,yes
+strong,Theft_Incidents_lag1 -> Wagon_Availability_Ratio_lag1,Customer_Trust_Index_lag1,-0.0002,"[-0.000, -0.000]",0.000***,0.000***,-0.0002,-0.0001,yes
+strong,USD_ZAR_Exchange_Rate_lag1 -> Diesel_Price_RL_lag1,"GDP_Growth_Proxy_lag1, Loco_Availability_Ratio_lag1",0.4724,"[-0.019, +0.963]",0.061*,0.078*,0.1888,0.1547,yes
+strong,USD_ZAR_Exchange_Rate_lag1 -> Vessel_Wait_Time_Avg_Hrs_lag1,"GDP_Growth_Proxy_lag1, Loco_Availability_Ratio_lag1, Avg_Delay_Hours_lag1, Customer_Trust_Index_lag1, Theft_Incidents_lag1",1.6755,"[+0.273, +3.078]",0.020**,0.031**,0.6766,0.6571,yes
+strong,Vessel_Wait_Time_Avg_Hrs_lag1 -> USD_ZAR_Exchange_Rate_lag1,"GDP_Growth_Proxy_lag1, Loco_Availability_Ratio_lag1, Avg_Delay_Hours_lag1, Customer_Trust_Index_lag1, Theft_Incidents_lag1",0.077,"[+0.047, +0.107]",0.000***,0.000***,0.1399,0.1573,yes
+strong,Wagon_Availability_Ratio_lag1 -> Theft_Incidents_lag1,Customer_Trust_Index_lag1,-946.7787,"[-1549.082, -344.476]",0.002***,0.004***,-200.6009,-167.8838,yes
