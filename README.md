@@ -19,10 +19,6 @@ This repository contains the reproducibility materials for my Bachelor thesis on
 - `environment.yml`  
   Conda environment file containing the Python version and package versions used for the analysis.
 
-## Data availability
-
-The raw NATCOR dataset is not included in this repository because it may be subject to data-sharing restrictions. The notebooks, generated figures, and environment file are provided for reproducibility of the analysis workflow.
-
 ## Reproducibility
 
 The analysis was conducted using Python 3.10.20. To recreate the environment, run:
