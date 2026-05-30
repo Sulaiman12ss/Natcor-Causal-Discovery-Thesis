@@ -1,0 +1,7 @@
+Algorithm,Precision,Normalised_Weight
+GES,0.9231,1.0
+FCI,0.8333,0.9027
+PC,0.8333,0.9027
+DirectLiNGAM,0.7857,0.8512
+Bayesian Network,0.7273,0.7879
+NOTEARS,0.3684,0.3991

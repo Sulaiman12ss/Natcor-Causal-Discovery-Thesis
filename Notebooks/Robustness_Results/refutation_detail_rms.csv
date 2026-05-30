@@ -1,3 +1,3 @@
 Edge,True theta,Placebo mean,Alt-lag theta,RCC mean theta,2010-14 theta,2015-19 theta,2020-24 theta
-Durban_Monthly_Rainfall_mm_lag1 -> Rail_Market_Share,+4.1e-05,+1.08e-06,+2.17e-05,+4.39e-05,-2.57e-05,+5.26e-05,+4.96e-05
-Rail_Market_Share -> Carbon_Intensity_Score,-71.1,-0.0757,N/A,-71.7,-74.4,-70.6,-69.7
+Durban_Monthly_Rainfall_mm_lag1 -> Rail_Market_Share,+0.000285,+2.29e-06,+0.000295,+0.000255,+0.000351,+0.000185,+0.000317
+Rail_Market_Share -> Carbon_Intensity_Score,-73.7,+0.102,N/A,-73.5,-75,-71.5,-73

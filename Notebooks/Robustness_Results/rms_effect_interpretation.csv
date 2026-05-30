@@ -1,0 +1,3 @@
+Layer,Edge,Controls,DML θ,DML 95% CI,DML p,FDR q,Practical effect,OLS θ,Refut passes
+strong,Durban_Monthly_Rainfall_mm_lag1 -> Rail_Market_Share,Customer_Trust_Index_lag1,+0.0002849,"[+0.0002513, +0.0003185]",0.000,0.000,+2.849 pp RMS per 100 mm rainfall,+0.0002459,3
+strong,Rail_Market_Share -> Carbon_Intensity_Score,none,-73.67,"[-75.11, -72.22]",0.000,0.000,-7.367 carbon-score units per +10 pp RMS,-73.67,2
